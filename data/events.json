@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-28T03:53:41.986Z",
-  "from": "2026-11-27",
-  "to": "2026-12-24",
+  "updated": "2026-11-28T18:13:44.661Z",
+  "from": "2026-11-28",
+  "to": "2026-12-25",
   "sources": {
     "The Z": {
       "ok": true,
@@ -12,18 +12,17 @@
     "Virginia MOCA": {
       "ok": true,
       "events": 3,
-      "checked": "2026-11-28T03:53:37.214Z"
+      "checked": "2026-11-28T18:13:38.490Z"
     },
     "Virginia Symphony": {
       "ok": true,
       "events": 7,
-      "checked": "2026-11-28T03:53:37.214Z"
+      "checked": "2026-11-28T18:13:38.490Z"
     },
     "Norfolk Arts": {
-      "ok": false,
-      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-      "keptFromLastRun": 2,
-      "checked": "2026-11-27T19:27:21.626Z"
+      "ok": true,
+      "events": 2,
+      "checked": "2026-11-28T18:13:38.490Z"
     },
     "Little Theatre of VB": {
       "ok": true,
@@ -33,32 +32,21 @@
     },
     "Ticketmaster": {
       "ok": true,
-      "events": 47,
-      "checked": "2026-11-28T03:53:37.214Z"
+      "events": 46,
+      "checked": "2026-11-28T18:13:38.490Z"
     },
     "Farmers markets": {
       "ok": true,
       "events": 6,
-      "checked": "2026-11-28T03:53:37.214Z"
+      "checked": "2026-11-28T18:13:38.490Z"
     },
     "Running (hand-kept)": {
       "ok": true,
       "events": 0,
-      "checked": "2026-11-28T03:53:37.214Z"
+      "checked": "2026-11-28T18:13:38.490Z"
     }
   },
   "events": [
-    {
-      "title": "The Legendary Wailers ft. Junior Marvin",
-      "date": "2026-11-27",
-      "time": "20:00",
-      "kind": "Music",
-      "place": "Elevation 27",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/the-legendary-wailers-ft-junior-marvin-virginia-beach-virginia-11-27-2026/event/0100652429246494",
-      "note": null,
-      "source": "Ticketmaster"
-    },
     {
       "title": "Shore Drive Farm Market",
       "date": "2026-11-28",
