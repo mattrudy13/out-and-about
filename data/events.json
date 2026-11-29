@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T15:00:06.360Z",
+  "updated": "2026-11-29T18:40:49.059Z",
   "from": "2026-11-29",
   "to": "2026-12-26",
   "sources": {
@@ -12,18 +12,17 @@
     "Virginia MOCA": {
       "ok": true,
       "events": 3,
-      "checked": "2026-11-28T23:42:18.486Z"
+      "checked": "2026-11-29T18:40:42.926Z"
     },
     "Virginia Symphony": {
       "ok": true,
       "events": 7,
-      "checked": "2026-11-28T23:42:18.486Z"
+      "checked": "2026-11-29T18:40:42.926Z"
     },
     "Norfolk Arts": {
-      "ok": false,
-      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-      "keptFromLastRun": 2,
-      "checked": "2026-11-28T18:13:38.490Z"
+      "ok": true,
+      "events": 2,
+      "checked": "2026-11-29T18:40:42.926Z"
     },
     "Little Theatre of VB": {
       "ok": true,
@@ -33,18 +32,18 @@
     },
     "Ticketmaster": {
       "ok": true,
-      "events": 46,
-      "checked": "2026-11-28T23:42:18.486Z"
+      "events": 44,
+      "checked": "2026-11-29T18:40:42.926Z"
     },
     "Farmers markets": {
       "ok": true,
       "events": 6,
-      "checked": "2026-11-28T23:42:18.486Z"
+      "checked": "2026-11-29T18:40:42.926Z"
     },
     "Running (hand-kept)": {
       "ok": true,
       "events": 0,
-      "checked": "2026-11-28T23:42:18.486Z"
+      "checked": "2026-11-29T18:40:42.926Z"
     }
   },
   "events": [
@@ -606,6 +605,18 @@
       "url": "https://www.ticketmaster.com/world-ballet-company-the-nutcracker-with-norfolk-virginia-12-22-2026/event/01006491DF995C93",
       "note": null,
       "source": "Ticketmaster"
+    },
+    {
+      "title": "Shore Drive Farm Market",
+      "date": "2026-12-26",
+      "time": "09:00",
+      "kind": "Market",
+      "place": "Shore Drive",
+      "city": "Virginia Beach",
+      "url": "https://marketspread.com/market/12678/shore-drive-farm-market/",
+      "free": true,
+      "note": "Free · check the date before you go",
+      "source": "Farmers markets"
     }
   ],
   "running": [
