@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-28T23:42:22.593Z",
-  "from": "2026-11-28",
-  "to": "2026-12-25",
+  "updated": "2026-11-29T15:00:06.360Z",
+  "from": "2026-11-29",
+  "to": "2026-12-26",
   "sources": {
     "The Z": {
       "ok": true,
-      "events": 1,
-      "checked": "2026-11-15T15:03:06.752Z",
+      "events": 3,
+      "checked": "2026-11-29T15:00:05.126Z",
       "macOnly": true
     },
     "Virginia MOCA": {
@@ -27,8 +27,8 @@
     },
     "Little Theatre of VB": {
       "ok": true,
-      "events": 1,
-      "checked": "2026-11-15T15:03:06.752Z",
+      "events": 0,
+      "checked": "2026-11-29T15:00:05.126Z",
       "macOnly": true
     },
     "Ticketmaster": {
@@ -48,40 +48,6 @@
     }
   },
   "events": [
-    {
-      "title": "Shore Drive Farm Market",
-      "date": "2026-11-28",
-      "time": "09:00",
-      "kind": "Market",
-      "place": "Shore Drive",
-      "city": "Virginia Beach",
-      "url": "https://marketspread.com/market/12678/shore-drive-farm-market/",
-      "free": true,
-      "note": "Free · check the date before you go",
-      "source": "Farmers markets"
-    },
-    {
-      "title": "Wilder Horses: A Tribute To The Rolling Stones",
-      "date": "2026-11-28",
-      "time": "20:00",
-      "kind": "Music",
-      "place": "Elevation 27",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/wilder-horses-a-tribute-to-the-virginia-beach-virginia-11-28-2026/event/01006528D61CCD9F",
-      "note": null,
-      "source": "Ticketmaster"
-    },
-    {
-      "title": "Emo Nite",
-      "date": "2026-11-28",
-      "time": "21:00",
-      "kind": "Music",
-      "place": "The Norva",
-      "city": "Norfolk",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe3pZ",
-      "note": null,
-      "source": "Ticketmaster"
-    },
     {
       "title": "THE STRAY CATS",
       "date": "2026-11-29",
@@ -206,6 +172,18 @@
       "url": "https://www.ticketmaster.com/jason-bonhams-led-zeppelin-evening-virginia-beach-virginia-12-07-2026/event/01006529DAEDF69D",
       "note": null,
       "source": "Ticketmaster"
+    },
+    {
+      "title": "Holiday Arts Mixer",
+      "kind": "Theater",
+      "place": "The Z (Zeiders American Dream Theater)",
+      "city": "Virginia Beach",
+      "url": "https://thez.org/event/holidaymixer/",
+      "free": false,
+      "date": "2026-12-08",
+      "time": "18:00",
+      "note": null,
+      "source": "The Z"
     },
     {
       "title": "Men Without Hats",
@@ -515,6 +493,18 @@
       "source": "Ticketmaster"
     },
     {
+      "title": "Holidivas",
+      "kind": "Music",
+      "place": "The Z (Zeiders American Dream Theater)",
+      "city": "Virginia Beach",
+      "url": "https://thez.org/event/holidivas-2/",
+      "free": false,
+      "date": "2026-12-18",
+      "time": null,
+      "note": "Runs through Dec 20",
+      "source": "The Z"
+    },
+    {
       "title": "Old Beach Farmers Market",
       "date": "2026-12-19",
       "time": "09:00",
@@ -662,6 +652,17 @@
       "from": "2026-12-11",
       "to": "2026-12-13",
       "source": "Ticketmaster"
+    },
+    {
+      "title": "Holidivas",
+      "kind": "Music",
+      "place": "The Z (Zeiders American Dream Theater)",
+      "city": "Virginia Beach",
+      "url": "https://thez.org/event/holidivas-2/",
+      "free": false,
+      "from": "2026-12-18",
+      "to": "2026-12-20",
+      "source": "The Z"
     },
     {
       "title": "Made in VA Biennial 2026",
