@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-30T03:25:40.529Z",
-  "from": "2026-11-29",
-  "to": "2026-12-26",
+  "updated": "2026-11-30T23:22:57.139Z",
+  "from": "2026-11-30",
+  "to": "2026-12-27",
   "sources": {
     "The Z": {
       "ok": true,
@@ -10,19 +10,21 @@
       "macOnly": true
     },
     "Virginia MOCA": {
-      "ok": true,
-      "events": 3,
+      "ok": false,
+      "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "keptFromLastRun": 3,
       "checked": "2026-11-30T03:25:34.219Z"
     },
     "Virginia Symphony": {
-      "ok": true,
-      "events": 7,
+      "ok": false,
+      "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "keptFromLastRun": 7,
       "checked": "2026-11-30T03:25:34.219Z"
     },
     "Norfolk Arts": {
       "ok": true,
       "events": 2,
-      "checked": "2026-11-30T03:25:34.219Z"
+      "checked": "2026-11-30T23:22:52.315Z"
     },
     "Little Theatre of VB": {
       "ok": true,
@@ -32,32 +34,21 @@
     },
     "Ticketmaster": {
       "ok": true,
-      "events": 44,
-      "checked": "2026-11-30T03:25:34.219Z"
+      "events": 43,
+      "checked": "2026-11-30T23:22:52.315Z"
     },
     "Farmers markets": {
       "ok": true,
       "events": 6,
-      "checked": "2026-11-30T03:25:34.219Z"
+      "checked": "2026-11-30T23:22:52.315Z"
     },
     "Running (hand-kept)": {
       "ok": true,
       "events": 0,
-      "checked": "2026-11-30T03:25:34.219Z"
+      "checked": "2026-11-30T23:22:52.315Z"
     }
   },
   "events": [
-    {
-      "title": "THE STRAY CATS",
-      "date": "2026-11-29",
-      "time": "20:00",
-      "kind": "Music",
-      "place": "The Dome by Rutter Mills",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/the-stray-cats-virginia-beach-virginia-11-29-2026/event/010064E9AD3B0E6A",
-      "note": null,
-      "source": "Ticketmaster"
-    },
     {
       "title": "Crazy Chester: Tribute To The Band & The Last Waltz 50th Anniversary",
       "date": "2026-12-02",
