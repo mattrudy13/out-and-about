@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-30T23:22:57.139Z",
-  "from": "2026-11-30",
-  "to": "2026-12-27",
+  "updated": "2026-12-02T07:57:43.228Z",
+  "from": "2026-12-02",
+  "to": "2026-12-29",
   "sources": {
     "The Z": {
       "ok": true,
@@ -10,21 +10,19 @@
       "macOnly": true
     },
     "Virginia MOCA": {
-      "ok": false,
-      "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-      "keptFromLastRun": 3,
-      "checked": "2026-11-30T03:25:34.219Z"
+      "ok": true,
+      "events": 3,
+      "checked": "2026-12-02T07:57:36.743Z"
     },
     "Virginia Symphony": {
-      "ok": false,
-      "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-      "keptFromLastRun": 7,
-      "checked": "2026-11-30T03:25:34.219Z"
+      "ok": true,
+      "events": 7,
+      "checked": "2026-12-02T07:57:36.743Z"
     },
     "Norfolk Arts": {
       "ok": true,
       "events": 2,
-      "checked": "2026-11-30T23:22:52.315Z"
+      "checked": "2026-12-02T07:57:36.743Z"
     },
     "Little Theatre of VB": {
       "ok": true,
@@ -34,18 +32,18 @@
     },
     "Ticketmaster": {
       "ok": true,
-      "events": 43,
-      "checked": "2026-11-30T23:22:52.315Z"
+      "events": 44,
+      "checked": "2026-12-02T07:57:36.743Z"
     },
     "Farmers markets": {
       "ok": true,
       "events": 6,
-      "checked": "2026-11-30T23:22:52.315Z"
+      "checked": "2026-12-02T07:57:36.743Z"
     },
     "Running (hand-kept)": {
       "ok": true,
       "events": 0,
-      "checked": "2026-11-30T23:22:52.315Z"
+      "checked": "2026-12-02T07:57:36.743Z"
     }
   },
   "events": [
@@ -187,11 +185,11 @@
       "source": "Ticketmaster"
     },
     {
-      "title": "Thursday Art Brew with the artists each month inside The Gallery at the Attucks",
+      "title": "Art Brew: Creative Cheer, A Holiday Celebration.",
       "kind": "Art",
       "place": "The Gallery at the Attucks Theatre",
       "city": "Norfolk",
-      "url": "https://norfolkarts.net/event/thursday-art-brew/2026-12-10/",
+      "url": "https://norfolkarts.net/event/thursday-art-brew-4/",
       "free": false,
       "date": "2026-12-10",
       "time": "17:30",
@@ -422,6 +420,17 @@
       "place": "Sandler Center For The Performing Arts",
       "city": "Virginia Beach",
       "url": "https://www.ticketmaster.com/jim-brickman-virginia-beach-virginia-12-16-2026/event/01006496CDB6D7A2",
+      "note": null,
+      "source": "Ticketmaster"
+    },
+    {
+      "title": "U.S. FLEET FORCES BAND",
+      "date": "2026-12-17",
+      "time": "19:00",
+      "kind": "Music",
+      "place": "Sandler Center For The Performing Arts",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/us-fleet-forces-band-virginia-beach-virginia-12-17-2026/event/01006579AF048407",
       "note": null,
       "source": "Ticketmaster"
     },
