@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-03T12:34:55.573Z",
-  "from": "2026-12-03",
-  "to": "2026-12-30",
+  "updated": "2026-12-04T08:34:52.557Z",
+  "from": "2026-12-04",
+  "to": "2026-12-31",
   "sources": {
     "The Z": {
       "ok": true,
@@ -12,17 +12,17 @@
     "Virginia MOCA": {
       "ok": true,
       "events": 3,
-      "checked": "2026-12-03T12:34:49.618Z"
+      "checked": "2026-12-04T08:34:47.023Z"
     },
     "Virginia Symphony": {
       "ok": true,
-      "events": 7,
-      "checked": "2026-12-03T12:34:49.618Z"
+      "events": 6,
+      "checked": "2026-12-04T08:34:47.023Z"
     },
     "Norfolk Arts": {
       "ok": true,
       "events": 2,
-      "checked": "2026-12-03T12:34:49.618Z"
+      "checked": "2026-12-04T08:34:47.023Z"
     },
     "Little Theatre of VB": {
       "ok": true,
@@ -32,33 +32,21 @@
     },
     "Ticketmaster": {
       "ok": true,
-      "events": 44,
-      "checked": "2026-12-03T12:34:49.618Z"
+      "events": 45,
+      "checked": "2026-12-04T08:34:47.023Z"
     },
     "Farmers markets": {
       "ok": true,
       "events": 6,
-      "checked": "2026-12-03T12:34:49.618Z"
+      "checked": "2026-12-04T08:34:47.023Z"
     },
     "Running (hand-kept)": {
       "ok": true,
       "events": 0,
-      "checked": "2026-12-03T12:34:49.618Z"
+      "checked": "2026-12-04T08:34:47.023Z"
     }
   },
   "events": [
-    {
-      "title": "Classical Christmas",
-      "kind": "Music",
-      "place": "Harrison Opera House",
-      "city": "Norfolk",
-      "url": "https://virginiasymphony.org/event/classical-christmas-3/",
-      "free": false,
-      "date": "2026-12-03",
-      "time": "19:30",
-      "note": null,
-      "source": "Virginia Symphony"
-    },
     {
       "title": "The Nutcracker",
       "date": "2026-12-04",
@@ -615,6 +603,28 @@
       "place": "Elevation 27",
       "city": "Virginia Beach",
       "url": "https://www.ticketmaster.com/dave-matthews-tribute-band-virginia-beach-virginia-12-30-2026/event/01006532AEFB36E2",
+      "note": null,
+      "source": "Ticketmaster"
+    },
+    {
+      "title": "RnB Block Party",
+      "date": "2026-12-31",
+      "time": "20:00",
+      "kind": "Music",
+      "place": "Scope Arena",
+      "city": "Norfolk",
+      "url": "https://www.ticketmaster.com/rnb-block-party-norfolk-virginia-12-31-2026/event/01006578A6457F34",
+      "note": null,
+      "source": "Ticketmaster"
+    },
+    {
+      "title": "Last Fair Deal: NYE Night 1",
+      "date": "2026-12-31",
+      "time": "21:00",
+      "kind": "Music",
+      "place": "Elevation 27",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/last-fair-deal-nye-night-1-virginia-beach-virginia-12-31-2026/event/0100652BAE901A98",
       "note": null,
       "source": "Ticketmaster"
     }
