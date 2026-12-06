@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-06T03:13:24.757Z",
-  "from": "2026-12-05",
-  "to": "2027-01-01",
+  "updated": "2026-12-06T15:00:06.924Z",
+  "from": "2026-12-06",
+  "to": "2027-01-02",
   "sources": {
     "The Z": {
       "ok": true,
-      "events": 3,
-      "checked": "2026-11-29T15:00:05.126Z",
+      "events": 2,
+      "checked": "2026-12-06T15:00:05.751Z",
       "macOnly": true
     },
     "Virginia MOCA": {
@@ -27,7 +27,7 @@
     "Little Theatre of VB": {
       "ok": true,
       "events": 0,
-      "checked": "2026-11-29T15:00:05.126Z",
+      "checked": "2026-12-06T15:00:05.751Z",
       "macOnly": true
     },
     "Ticketmaster": {
@@ -47,75 +47,6 @@
     }
   },
   "events": [
-    {
-      "title": "Old Beach Farmers Market",
-      "date": "2026-12-05",
-      "time": "09:00",
-      "kind": "Market",
-      "place": "19th St, Old Beach",
-      "city": "Virginia Beach",
-      "url": "https://marketspread.com/market/9028/old-beach-farmers-market",
-      "free": true,
-      "note": "Free · check the date before you go",
-      "source": "Farmers markets"
-    },
-    {
-      "title": "Shore Drive Farm Market",
-      "date": "2026-12-05",
-      "time": "09:00",
-      "kind": "Market",
-      "place": "Shore Drive",
-      "city": "Virginia Beach",
-      "url": "https://marketspread.com/market/12678/shore-drive-farm-market/",
-      "free": true,
-      "note": "Free · check the date before you go",
-      "source": "Farmers markets"
-    },
-    {
-      "title": "Virginia Musical Theatre-Million Dollar Quartet Christmas",
-      "date": "2026-12-05",
-      "time": "14:00",
-      "kind": "Theater",
-      "place": "Sandler Center For The Performing Arts",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/virginia-musical-theatremillion-dollar-quartet-christmas-virginia-beach-virginia-12-05-2026/event/010064D6B51FE362",
-      "note": "3 shows through Dec 6",
-      "source": "Ticketmaster"
-    },
-    {
-      "title": "Sabaton: Legends on Tour",
-      "date": "2026-12-05",
-      "time": "19:00",
-      "kind": "Music",
-      "place": "The Dome by Rutter Mills",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/sabaton-legends-on-tour-virginia-beach-virginia-12-05-2026/event/0100632AE88F87C2",
-      "note": "Rescheduled",
-      "source": "Ticketmaster"
-    },
-    {
-      "title": "The Nutcracker",
-      "date": "2026-12-05",
-      "time": "19:00",
-      "kind": "Theater",
-      "place": "Harrison Opera House",
-      "city": "Norfolk",
-      "url": "https://www.ticketmaster.com/the-nutcracker-norfolk-virginia-12-05-2026/event/01006498E9448567",
-      "note": null,
-      "source": "Ticketmaster"
-    },
-    {
-      "title": "Tidewater Winds: Santa Swings",
-      "kind": "Music",
-      "place": "The Z (Zeiders American Dream Theater)",
-      "city": "Virginia Beach",
-      "url": "https://thez.org/event/tidewater-winds-santa-swings/",
-      "free": false,
-      "date": "2026-12-05",
-      "time": "19:00",
-      "note": null,
-      "source": "The Z"
-    },
     {
       "title": "The Nutcracker",
       "date": "2026-12-06",
