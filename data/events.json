@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T15:00:06.924Z",
+  "updated": "2026-12-06T18:43:00.651Z",
   "from": "2026-12-06",
   "to": "2027-01-02",
   "sources": {
@@ -12,17 +12,17 @@
     "Virginia MOCA": {
       "ok": true,
       "events": 3,
-      "checked": "2026-12-06T03:13:18.701Z"
+      "checked": "2026-12-06T18:42:54.979Z"
     },
     "Virginia Symphony": {
       "ok": true,
       "events": 6,
-      "checked": "2026-12-06T03:13:18.701Z"
+      "checked": "2026-12-06T18:42:54.979Z"
     },
     "Norfolk Arts": {
       "ok": true,
       "events": 2,
-      "checked": "2026-12-06T03:13:18.701Z"
+      "checked": "2026-12-06T18:42:54.979Z"
     },
     "Little Theatre of VB": {
       "ok": true,
@@ -32,18 +32,18 @@
     },
     "Ticketmaster": {
       "ok": true,
-      "events": 43,
-      "checked": "2026-12-06T03:13:18.701Z"
+      "events": 40,
+      "checked": "2026-12-06T18:42:54.979Z"
     },
     "Farmers markets": {
       "ok": true,
       "events": 6,
-      "checked": "2026-12-06T03:13:18.701Z"
+      "checked": "2026-12-06T18:42:54.979Z"
     },
     "Running (hand-kept)": {
       "ok": true,
       "events": 0,
-      "checked": "2026-12-06T03:13:18.701Z"
+      "checked": "2026-12-06T18:42:54.979Z"
     }
   },
   "events": [
@@ -55,6 +55,17 @@
       "place": "Harrison Opera House",
       "city": "Norfolk",
       "url": "https://www.ticketmaster.com/the-nutcracker-norfolk-virginia-12-06-2026/event/01006498E946856D",
+      "note": null,
+      "source": "Ticketmaster"
+    },
+    {
+      "title": "Virginia Musical Theatre-Million Dollar Quartet Christmas",
+      "date": "2026-12-06",
+      "time": "14:30",
+      "kind": "Theater",
+      "place": "Sandler Center For The Performing Arts",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/virginia-musical-theatremillion-dollar-quartet-christmas-virginia-beach-virginia-12-06-2026/event/010064D6B523E36D",
       "note": null,
       "source": "Ticketmaster"
     },
@@ -569,20 +580,44 @@
       "url": "https://www.ticketmaster.com/last-fair-deal-new-years-day-virginia-beach-virginia-01-01-2027/event/0100652BAFB71F7B",
       "note": null,
       "source": "Ticketmaster"
+    },
+    {
+      "title": "Old Beach Farmers Market",
+      "date": "2027-01-02",
+      "time": "09:00",
+      "kind": "Market",
+      "place": "19th St, Old Beach",
+      "city": "Virginia Beach",
+      "url": "https://marketspread.com/market/9028/old-beach-farmers-market",
+      "free": true,
+      "note": "Free",
+      "source": "Farmers markets"
+    },
+    {
+      "title": "Shore Drive Farm Market",
+      "date": "2027-01-02",
+      "time": "09:00",
+      "kind": "Market",
+      "place": "Shore Drive",
+      "city": "Virginia Beach",
+      "url": "https://marketspread.com/market/12678/shore-drive-farm-market/",
+      "free": true,
+      "note": "Free · check the date before you go",
+      "source": "Farmers markets"
+    },
+    {
+      "title": "KR3TURE",
+      "date": "2027-01-02",
+      "time": "20:00",
+      "kind": "Music",
+      "place": "Elevation 27",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/kr3ture-virginia-beach-virginia-01-02-2027/event/0100656BD377FC82",
+      "note": null,
+      "source": "Ticketmaster"
     }
   ],
   "running": [
-    {
-      "title": "Virginia Musical Theatre-Million Dollar Quartet Christmas",
-      "kind": "Theater",
-      "place": "Sandler Center For The Performing Arts",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/virginia-musical-theatremillion-dollar-quartet-christmas-virginia-beach-virginia-12-05-2026/event/010064D6B51FE362",
-      "free": false,
-      "from": "2026-12-05",
-      "to": "2026-12-06",
-      "source": "Ticketmaster"
-    },
     {
       "title": "Funny Girl",
       "kind": "Theater",
