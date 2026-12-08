@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-07T23:48:03.507Z",
-  "from": "2026-12-07",
-  "to": "2027-01-03",
+  "updated": "2026-12-08T21:55:53.686Z",
+  "from": "2026-12-08",
+  "to": "2027-01-04",
   "sources": {
     "The Z": {
       "ok": true,
@@ -12,17 +12,17 @@
     "Virginia MOCA": {
       "ok": true,
       "events": 3,
-      "checked": "2026-12-07T23:47:58.520Z"
+      "checked": "2026-12-08T21:55:47.646Z"
     },
     "Virginia Symphony": {
       "ok": true,
       "events": 6,
-      "checked": "2026-12-07T23:47:58.520Z"
+      "checked": "2026-12-08T21:55:47.646Z"
     },
     "Norfolk Arts": {
       "ok": true,
       "events": 2,
-      "checked": "2026-12-07T23:47:58.520Z"
+      "checked": "2026-12-08T21:55:47.646Z"
     },
     "Little Theatre of VB": {
       "ok": true,
@@ -32,32 +32,21 @@
     },
     "Ticketmaster": {
       "ok": true,
-      "events": 38,
-      "checked": "2026-12-07T23:47:58.520Z"
+      "events": 37,
+      "checked": "2026-12-08T21:55:47.646Z"
     },
     "Farmers markets": {
       "ok": true,
       "events": 6,
-      "checked": "2026-12-07T23:47:58.520Z"
+      "checked": "2026-12-08T21:55:47.646Z"
     },
     "Running (hand-kept)": {
       "ok": true,
       "events": 0,
-      "checked": "2026-12-07T23:47:58.520Z"
+      "checked": "2026-12-08T21:55:47.646Z"
     }
   },
   "events": [
-    {
-      "title": "Jason Bonham's Led Zeppelin Evening",
-      "date": "2026-12-07",
-      "time": "20:00",
-      "kind": "Music",
-      "place": "The Dome by Rutter Mills",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/jason-bonhams-led-zeppelin-evening-virginia-beach-virginia-12-07-2026/event/01006529DAEDF69D",
-      "note": null,
-      "source": "Ticketmaster"
-    },
     {
       "title": "Holiday Arts Mixer",
       "kind": "Theater",
@@ -549,7 +538,7 @@
       "source": "Ticketmaster"
     },
     {
-      "title": "Last Fair Deal: New Year's Day Night 2",
+      "title": "Last Fair Deal: New Year's Day Night 2 w/ The Dirty Grass Players",
       "date": "2027-01-01",
       "time": "20:00",
       "kind": "Music",
