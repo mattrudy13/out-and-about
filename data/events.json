@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-08T21:55:53.686Z",
-  "from": "2026-12-08",
-  "to": "2027-01-04",
+  "updated": "2026-12-09T06:43:47.343Z",
+  "from": "2026-12-09",
+  "to": "2027-01-05",
   "sources": {
     "The Z": {
       "ok": true,
@@ -12,17 +12,17 @@
     "Virginia MOCA": {
       "ok": true,
       "events": 3,
-      "checked": "2026-12-08T21:55:47.646Z"
+      "checked": "2026-12-09T06:43:41.453Z"
     },
     "Virginia Symphony": {
       "ok": true,
       "events": 6,
-      "checked": "2026-12-08T21:55:47.646Z"
+      "checked": "2026-12-09T06:43:41.453Z"
     },
     "Norfolk Arts": {
       "ok": true,
       "events": 2,
-      "checked": "2026-12-08T21:55:47.646Z"
+      "checked": "2026-12-09T06:43:41.453Z"
     },
     "Little Theatre of VB": {
       "ok": true,
@@ -32,33 +32,21 @@
     },
     "Ticketmaster": {
       "ok": true,
-      "events": 37,
-      "checked": "2026-12-08T21:55:47.646Z"
+      "events": 38,
+      "checked": "2026-12-09T06:43:41.453Z"
     },
     "Farmers markets": {
       "ok": true,
       "events": 6,
-      "checked": "2026-12-08T21:55:47.646Z"
+      "checked": "2026-12-09T06:43:41.453Z"
     },
     "Running (hand-kept)": {
       "ok": true,
       "events": 0,
-      "checked": "2026-12-08T21:55:47.646Z"
+      "checked": "2026-12-09T06:43:41.453Z"
     }
   },
   "events": [
-    {
-      "title": "Holiday Arts Mixer",
-      "kind": "Theater",
-      "place": "The Z (Zeiders American Dream Theater)",
-      "city": "Virginia Beach",
-      "url": "https://thez.org/event/holidaymixer/",
-      "free": false,
-      "date": "2026-12-08",
-      "time": "18:00",
-      "note": null,
-      "source": "The Z"
-    },
     {
       "title": "Men Without Hats",
       "date": "2026-12-09",
@@ -580,6 +568,17 @@
       "place": "Elevation 27",
       "city": "Virginia Beach",
       "url": "https://www.ticketmaster.com/kr3ture-virginia-beach-virginia-01-02-2027/event/0100656BD377FC82",
+      "note": null,
+      "source": "Ticketmaster"
+    },
+    {
+      "title": "Waitress",
+      "date": "2027-01-05",
+      "time": "19:30",
+      "kind": "Theater",
+      "place": "Harrison Opera House",
+      "city": "Norfolk",
+      "url": "https://www.ticketmaster.com/waitress-touring-norfolk-virginia-01-05-2027/event/0100647EB860EDAD",
       "note": null,
       "source": "Ticketmaster"
     }
