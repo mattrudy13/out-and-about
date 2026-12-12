@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-11T03:23:05.556Z",
-  "from": "2026-12-10",
-  "to": "2027-01-06",
+  "updated": "2026-12-12T03:20:36.145Z",
+  "from": "2026-12-11",
+  "to": "2027-01-07",
   "sources": {
     "The Z": {
       "ok": true,
@@ -10,19 +10,21 @@
       "macOnly": true
     },
     "Virginia MOCA": {
-      "ok": true,
-      "events": 3,
+      "ok": false,
+      "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "keptFromLastRun": 3,
       "checked": "2026-12-11T03:22:59.896Z"
     },
     "Virginia Symphony": {
-      "ok": true,
-      "events": 6,
+      "ok": false,
+      "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "keptFromLastRun": 5,
       "checked": "2026-12-11T03:22:59.896Z"
     },
     "Norfolk Arts": {
       "ok": true,
-      "events": 2,
-      "checked": "2026-12-11T03:22:59.896Z"
+      "events": 1,
+      "checked": "2026-12-12T03:20:31.554Z"
     },
     "Little Theatre of VB": {
       "ok": true,
@@ -33,55 +35,20 @@
     "Ticketmaster": {
       "ok": true,
       "events": 38,
-      "checked": "2026-12-11T03:22:59.896Z"
+      "checked": "2026-12-12T03:20:31.554Z"
     },
     "Farmers markets": {
       "ok": true,
       "events": 6,
-      "checked": "2026-12-11T03:22:59.896Z"
+      "checked": "2026-12-12T03:20:31.554Z"
     },
     "Running (hand-kept)": {
       "ok": true,
       "events": 0,
-      "checked": "2026-12-11T03:22:59.896Z"
+      "checked": "2026-12-12T03:20:31.554Z"
     }
   },
   "events": [
-    {
-      "title": "Art Brew: Creative Cheer, A Holiday Celebration.",
-      "kind": "Art",
-      "place": "The Gallery at the Attucks Theatre",
-      "city": "Norfolk",
-      "url": "https://norfolkarts.net/event/thursday-art-brew-4/",
-      "free": false,
-      "date": "2026-12-10",
-      "time": "17:30",
-      "note": null,
-      "source": "Norfolk Arts"
-    },
-    {
-      "title": "Handel’s Messiah",
-      "kind": "Music",
-      "place": "Regent University Theatre",
-      "city": "Virginia Beach",
-      "url": "https://virginiasymphony.org/event/handels-messiah-3/",
-      "free": false,
-      "date": "2026-12-10",
-      "time": "19:30",
-      "note": null,
-      "source": "Virginia Symphony"
-    },
-    {
-      "title": "Bobby Nsenga",
-      "date": "2026-12-10",
-      "time": "20:00",
-      "kind": "Music",
-      "place": "Elevation 27",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/bobby-nsenga-virginia-beach-virginia-12-10-2026/event/0100653CC80321BC",
-      "note": null,
-      "source": "Ticketmaster"
-    },
     {
       "title": "Night Shift VI",
       "kind": "Art",
@@ -568,18 +535,7 @@
       "place": "Harrison Opera House",
       "city": "Norfolk",
       "url": "https://www.ticketmaster.com/waitress-touring-norfolk-virginia-01-05-2027/event/0100647EB860EDAD",
-      "note": null,
-      "source": "Ticketmaster"
-    },
-    {
-      "title": "Waitress",
-      "date": "2027-01-06",
-      "time": "19:30",
-      "kind": "Theater",
-      "place": "Harrison Opera House",
-      "city": "Norfolk",
-      "url": "https://www.ticketmaster.com/waitress-touring-norfolk-virginia-01-06-2027/event/0100647EB861EDB1",
-      "note": null,
+      "note": "3 shows through Jan 7",
       "source": "Ticketmaster"
     }
   ],
@@ -616,6 +572,17 @@
       "from": "2026-12-18",
       "to": "2026-12-20",
       "source": "The Z"
+    },
+    {
+      "title": "Waitress",
+      "kind": "Theater",
+      "place": "Harrison Opera House",
+      "city": "Norfolk",
+      "url": "https://www.ticketmaster.com/waitress-touring-norfolk-virginia-01-05-2027/event/0100647EB860EDAD",
+      "free": false,
+      "from": "2027-01-05",
+      "to": "2027-01-07",
+      "source": "Ticketmaster"
     },
     {
       "title": "Made in VA Biennial 2026",
