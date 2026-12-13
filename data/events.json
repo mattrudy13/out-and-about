@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-13T01:59:14.119Z",
-  "from": "2026-12-12",
-  "to": "2027-01-08",
+  "updated": "2026-12-13T15:00:04.941Z",
+  "from": "2026-12-13",
+  "to": "2027-01-09",
   "sources": {
     "The Z": {
       "ok": true,
-      "events": 2,
-      "checked": "2026-12-06T15:00:05.751Z",
+      "events": 1,
+      "checked": "2026-12-13T15:00:03.173Z",
       "macOnly": true
     },
     "Virginia MOCA": {
@@ -27,7 +27,7 @@
     "Little Theatre of VB": {
       "ok": true,
       "events": 0,
-      "checked": "2026-12-06T15:00:05.751Z",
+      "checked": "2026-12-13T15:00:03.173Z",
       "macOnly": true
     },
     "Ticketmaster": {
@@ -47,62 +47,6 @@
     }
   },
   "events": [
-    {
-      "title": "Shore Drive Farm Market",
-      "date": "2026-12-12",
-      "time": "09:00",
-      "kind": "Market",
-      "place": "Shore Drive",
-      "city": "Virginia Beach",
-      "url": "https://marketspread.com/market/12678/shore-drive-farm-market/",
-      "free": true,
-      "note": "Free · check the date before you go",
-      "source": "Farmers markets"
-    },
-    {
-      "title": "Ballet Virginia: The Nutcracker",
-      "date": "2026-12-12",
-      "time": "14:00",
-      "kind": "Theater",
-      "place": "Sandler Center For The Performing Arts",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/ballet-virginia-the-nutcracker-virginia-beach-virginia-12-12-2026/event/0100650A8961674C",
-      "note": "4 shows through Dec 13",
-      "source": "Ticketmaster"
-    },
-    {
-      "title": "Masterwork The Christmas Gift",
-      "date": "2026-12-12",
-      "time": "19:00",
-      "kind": "Theater",
-      "place": "Harrison Opera House",
-      "city": "Norfolk",
-      "url": "https://www.ticketmaster.com/masterwork-the-christmas-gift-norfolk-virginia-12-12-2026/event/010065493C53CA77",
-      "note": null,
-      "source": "Ticketmaster"
-    },
-    {
-      "title": "A Jazzy Christmas Show feat. Marion Meadows-Brian Simpson-Althea Rene",
-      "date": "2026-12-12",
-      "time": "20:00",
-      "kind": "Music",
-      "place": "Attucks Theatre",
-      "city": "Norfolk",
-      "url": "https://www.ticketmaster.com/a-jazzy-christmas-show-feat-marion-norfolk-virginia-12-12-2026/event/010064520B4B12CF",
-      "note": null,
-      "source": "Ticketmaster"
-    },
-    {
-      "title": "Beach Floyd: Dark Side Of Oz",
-      "date": "2026-12-12",
-      "time": "20:00",
-      "kind": "Music",
-      "place": "Elevation 27",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/beach-floyd-dark-side-of-oz-virginia-beach-virginia-12-12-2026/event/010065280240E673",
-      "note": "Rescheduled",
-      "source": "Ticketmaster"
-    },
     {
       "title": "Gift & Gallery: A Holiday Art Market",
       "kind": "Art",
