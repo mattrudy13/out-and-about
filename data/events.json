@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-12T03:20:36.145Z",
-  "from": "2026-12-11",
-  "to": "2027-01-07",
+  "updated": "2026-12-13T01:59:14.119Z",
+  "from": "2026-12-12",
+  "to": "2027-01-08",
   "sources": {
     "The Z": {
       "ok": true,
@@ -10,21 +10,19 @@
       "macOnly": true
     },
     "Virginia MOCA": {
-      "ok": false,
-      "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-      "keptFromLastRun": 3,
-      "checked": "2026-12-11T03:22:59.896Z"
+      "ok": true,
+      "events": 3,
+      "checked": "2026-12-13T01:59:09.335Z"
     },
     "Virginia Symphony": {
-      "ok": false,
-      "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-      "keptFromLastRun": 5,
-      "checked": "2026-12-11T03:22:59.896Z"
+      "ok": true,
+      "events": 4,
+      "checked": "2026-12-13T01:59:09.335Z"
     },
     "Norfolk Arts": {
       "ok": true,
       "events": 1,
-      "checked": "2026-12-12T03:20:31.554Z"
+      "checked": "2026-12-13T01:59:09.335Z"
     },
     "Little Theatre of VB": {
       "ok": true,
@@ -34,67 +32,21 @@
     },
     "Ticketmaster": {
       "ok": true,
-      "events": 38,
-      "checked": "2026-12-12T03:20:31.554Z"
+      "events": 37,
+      "checked": "2026-12-13T01:59:09.335Z"
     },
     "Farmers markets": {
       "ok": true,
       "events": 6,
-      "checked": "2026-12-12T03:20:31.554Z"
+      "checked": "2026-12-13T01:59:09.335Z"
     },
     "Running (hand-kept)": {
       "ok": true,
       "events": 0,
-      "checked": "2026-12-12T03:20:31.554Z"
+      "checked": "2026-12-13T01:59:09.335Z"
     }
   },
   "events": [
-    {
-      "title": "Night Shift VI",
-      "kind": "Art",
-      "place": "Virginia MOCA",
-      "city": "Virginia Beach",
-      "url": "https://virginiamoca.org/event/night-shift-vi/",
-      "free": false,
-      "date": "2026-12-11",
-      "time": "18:00",
-      "note": null,
-      "source": "Virginia MOCA"
-    },
-    {
-      "title": "Ballet Virginia: The Nutcracker",
-      "date": "2026-12-11",
-      "time": "19:30",
-      "kind": "Theater",
-      "place": "Sandler Center For The Performing Arts",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/ballet-virginia-the-nutcracker-virginia-beach-virginia-12-11-2026/event/0100650A895F6746",
-      "note": "5 shows through Dec 13",
-      "source": "Ticketmaster"
-    },
-    {
-      "title": "Handel’s Messiah",
-      "kind": "Music",
-      "place": "Harrison Opera House",
-      "city": "Norfolk",
-      "url": "https://virginiasymphony.org/event/handels-messiah-2/",
-      "free": false,
-      "date": "2026-12-11",
-      "time": "19:30",
-      "note": null,
-      "source": "Virginia Symphony"
-    },
-    {
-      "title": "The Fighting Jamesons",
-      "date": "2026-12-11",
-      "time": "20:00",
-      "kind": "Music",
-      "place": "Elevation 27",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/the-fighting-jamesons-virginia-beach-virginia-12-11-2026/event/0100649EB0F9316A",
-      "note": "Rescheduled",
-      "source": "Ticketmaster"
-    },
     {
       "title": "Shore Drive Farm Market",
       "date": "2026-12-12",
@@ -108,14 +60,14 @@
       "source": "Farmers markets"
     },
     {
-      "title": "Gwar w/ Midnight - Band",
+      "title": "Ballet Virginia: The Nutcracker",
       "date": "2026-12-12",
-      "time": "19:00",
-      "kind": "Music",
-      "place": "The Norva",
-      "city": "Norfolk",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70837",
-      "note": null,
+      "time": "14:00",
+      "kind": "Theater",
+      "place": "Sandler Center For The Performing Arts",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/ballet-virginia-the-nutcracker-virginia-beach-virginia-12-12-2026/event/0100650A8961674C",
+      "note": "4 shows through Dec 13",
       "source": "Ticketmaster"
     },
     {
@@ -535,7 +487,30 @@
       "place": "Harrison Opera House",
       "city": "Norfolk",
       "url": "https://www.ticketmaster.com/waitress-touring-norfolk-virginia-01-05-2027/event/0100647EB860EDAD",
-      "note": "3 shows through Jan 7",
+      "note": "4 shows through Jan 8",
+      "source": "Ticketmaster"
+    },
+    {
+      "title": "Artful Insights: Made in VA Biennial",
+      "kind": "Art",
+      "place": "Virginia MOCA",
+      "city": "Virginia Beach",
+      "url": "https://virginiamoca.org/event/artful-insights-made-in-va-biennial-2026/",
+      "free": false,
+      "date": "2027-01-07",
+      "time": "18:00",
+      "note": null,
+      "source": "Virginia MOCA"
+    },
+    {
+      "title": "Double Duran - The Ultimate Duran Duran Experience",
+      "date": "2027-01-08",
+      "time": "20:00",
+      "kind": "Music",
+      "place": "Elevation 27",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/double-duran-the-ultimate-duran-duran-virginia-beach-virginia-01-08-2027/event/0100654203B115DF",
+      "note": null,
       "source": "Ticketmaster"
     }
   ],
@@ -556,9 +531,9 @@
       "kind": "Theater",
       "place": "Sandler Center For The Performing Arts",
       "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/ballet-virginia-the-nutcracker-virginia-beach-virginia-12-11-2026/event/0100650A895F6746",
+      "url": "https://www.ticketmaster.com/ballet-virginia-the-nutcracker-virginia-beach-virginia-12-12-2026/event/0100650A8961674C",
       "free": false,
-      "from": "2026-12-11",
+      "from": "2026-12-12",
       "to": "2026-12-13",
       "source": "Ticketmaster"
     },
@@ -581,7 +556,7 @@
       "url": "https://www.ticketmaster.com/waitress-touring-norfolk-virginia-01-05-2027/event/0100647EB860EDAD",
       "free": false,
       "from": "2027-01-05",
-      "to": "2027-01-07",
+      "to": "2027-01-08",
       "source": "Ticketmaster"
     },
     {
