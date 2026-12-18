@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T22:00:45.616Z",
+  "updated": "2026-12-18T01:28:55.427Z",
   "from": "2026-12-17",
   "to": "2027-01-13",
   "sources": {
@@ -10,21 +10,19 @@
       "macOnly": true
     },
     "Virginia MOCA": {
-      "ok": false,
-      "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-      "keptFromLastRun": 1,
-      "checked": "2026-12-17T16:30:27.646Z"
+      "ok": true,
+      "events": 1,
+      "checked": "2026-12-18T01:28:50.231Z"
     },
     "Virginia Symphony": {
-      "ok": false,
-      "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-      "keptFromLastRun": 3,
-      "checked": "2026-12-17T16:30:27.646Z"
+      "ok": true,
+      "events": 3,
+      "checked": "2026-12-18T01:28:50.231Z"
     },
     "Norfolk Arts": {
       "ok": true,
       "events": 1,
-      "checked": "2026-12-17T22:00:42.863Z"
+      "checked": "2026-12-18T01:28:50.231Z"
     },
     "Little Theatre of VB": {
       "ok": true,
@@ -34,18 +32,18 @@
     },
     "Ticketmaster": {
       "ok": true,
-      "events": 27,
-      "checked": "2026-12-17T22:00:42.863Z"
+      "events": 26,
+      "checked": "2026-12-18T01:28:50.231Z"
     },
     "Farmers markets": {
       "ok": true,
       "events": 6,
-      "checked": "2026-12-17T22:00:42.863Z"
+      "checked": "2026-12-18T01:28:50.231Z"
     },
     "Running (hand-kept)": {
       "ok": true,
       "events": 0,
-      "checked": "2026-12-17T22:00:42.863Z"
+      "checked": "2026-12-18T01:28:50.231Z"
     }
   },
   "events": [
@@ -57,17 +55,6 @@
       "place": "Sandler Center For The Performing Arts",
       "city": "Virginia Beach",
       "url": "https://www.ticketmaster.com/us-fleet-forces-band-virginia-beach-virginia-12-17-2026/event/01006579AF048407",
-      "note": null,
-      "source": "Ticketmaster"
-    },
-    {
-      "title": "Daily Bread",
-      "date": "2026-12-17",
-      "time": "19:30",
-      "kind": "Music",
-      "place": "The Norva",
-      "city": "Norfolk",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZd_N",
       "note": null,
       "source": "Ticketmaster"
     },
