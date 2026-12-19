@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-19T01:15:13.432Z",
-  "from": "2026-12-18",
-  "to": "2027-01-14",
+  "updated": "2026-12-19T15:27:42.131Z",
+  "from": "2026-12-19",
+  "to": "2027-01-15",
   "sources": {
     "The Z": {
       "ok": true,
@@ -10,18 +10,21 @@
       "macOnly": true
     },
     "Virginia MOCA": {
-      "ok": true,
-      "events": 1,
+      "ok": false,
+      "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "keptFromLastRun": 1,
       "checked": "2026-12-19T01:15:08.857Z"
     },
     "Virginia Symphony": {
-      "ok": true,
-      "events": 3,
+      "ok": false,
+      "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "keptFromLastRun": 1,
       "checked": "2026-12-19T01:15:08.857Z"
     },
     "Norfolk Arts": {
-      "ok": true,
-      "events": 1,
+      "ok": false,
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+      "keptFromLastRun": 1,
       "checked": "2026-12-19T01:15:08.857Z"
     },
     "Little Theatre of VB": {
@@ -32,68 +35,21 @@
     },
     "Ticketmaster": {
       "ok": true,
-      "events": 24,
-      "checked": "2026-12-19T01:15:08.857Z"
+      "events": 23,
+      "checked": "2026-12-19T15:27:40.874Z"
     },
     "Farmers markets": {
       "ok": true,
       "events": 6,
-      "checked": "2026-12-19T01:15:08.857Z"
+      "checked": "2026-12-19T15:27:40.874Z"
     },
     "Running (hand-kept)": {
       "ok": true,
       "events": 0,
-      "checked": "2026-12-19T01:15:08.857Z"
+      "checked": "2026-12-19T15:27:40.874Z"
     }
   },
   "events": [
-    {
-      "title": "COFFEE CONCERT: Holiday POPS!",
-      "kind": "Music",
-      "place": "Harrison Opera House",
-      "city": "Norfolk",
-      "url": "https://virginiasymphony.org/event/coffee-concert-holiday-pops/",
-      "free": false,
-      "date": "2026-12-18",
-      "time": "11:00",
-      "note": null,
-      "source": "Virginia Symphony"
-    },
-    {
-      "title": "Holiday POPS!",
-      "kind": "Music",
-      "place": "Harrison Opera House",
-      "city": "Norfolk",
-      "url": "https://virginiasymphony.org/event/holiday-pops-5/",
-      "free": false,
-      "date": "2026-12-18",
-      "time": "19:30",
-      "note": null,
-      "source": "Virginia Symphony"
-    },
-    {
-      "title": "Let's Get Rocked: The Def Leppard Experience & Poisonous Crue",
-      "date": "2026-12-18",
-      "time": "20:00",
-      "kind": "Music",
-      "place": "Elevation 27",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/lets-get-rocked-the-def-leppard-virginia-beach-virginia-12-18-2026/event/0100654F9B3FAD6B",
-      "note": null,
-      "source": "Ticketmaster"
-    },
-    {
-      "title": "Holidivas",
-      "kind": "Music",
-      "place": "The Z (Zeiders American Dream Theater)",
-      "city": "Virginia Beach",
-      "url": "https://thez.org/event/holidivas-2/",
-      "free": false,
-      "date": "2026-12-18",
-      "time": null,
-      "note": "Runs through Dec 20",
-      "source": "The Z"
-    },
     {
       "title": "Old Beach Farmers Market",
       "date": "2026-12-19",
@@ -342,6 +298,17 @@
       "place": "Elevation 27",
       "city": "Virginia Beach",
       "url": "https://www.ticketmaster.com/shot-thru-the-heart-a-bon-virginia-beach-virginia-01-09-2027/event/01006546E156FCD6",
+      "note": null,
+      "source": "Ticketmaster"
+    },
+    {
+      "title": "Wannabe: The Spice Girls Tribute",
+      "date": "2027-01-15",
+      "time": "20:00",
+      "kind": "Theater",
+      "place": "Elevation 27",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/wannabe-the-spice-girls-tribute-virginia-beach-virginia-01-15-2027/event/01006548B405F19C",
       "note": null,
       "source": "Ticketmaster"
     }
