@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T15:00:04.994Z",
+  "updated": "2026-12-20T15:40:46.417Z",
   "from": "2026-12-20",
   "to": "2027-01-16",
   "sources": {
@@ -12,17 +12,17 @@
     "Virginia MOCA": {
       "ok": true,
       "events": 1,
-      "checked": "2026-12-20T00:54:21.516Z"
+      "checked": "2026-12-20T15:40:41.614Z"
     },
     "Virginia Symphony": {
       "ok": true,
-      "events": 1,
-      "checked": "2026-12-20T00:54:21.516Z"
+      "events": 2,
+      "checked": "2026-12-20T15:40:41.614Z"
     },
     "Norfolk Arts": {
       "ok": true,
       "events": 1,
-      "checked": "2026-12-20T00:54:21.516Z"
+      "checked": "2026-12-20T15:40:41.614Z"
     },
     "Little Theatre of VB": {
       "ok": true,
@@ -32,18 +32,18 @@
     },
     "Ticketmaster": {
       "ok": true,
-      "events": 23,
-      "checked": "2026-12-20T00:54:21.516Z"
+      "events": 22,
+      "checked": "2026-12-20T15:40:41.614Z"
     },
     "Farmers markets": {
       "ok": true,
       "events": 6,
-      "checked": "2026-12-20T00:54:21.516Z"
+      "checked": "2026-12-20T15:40:41.614Z"
     },
     "Running (hand-kept)": {
       "ok": true,
       "events": 0,
-      "checked": "2026-12-20T00:54:21.516Z"
+      "checked": "2026-12-20T15:40:41.614Z"
     }
   },
   "events": [
@@ -248,6 +248,88 @@
       "place": "Elevation 27",
       "city": "Virginia Beach",
       "url": "https://www.ticketmaster.com/wannabe-the-spice-girls-tribute-virginia-beach-virginia-01-15-2027/event/01006548B405F19C",
+      "note": null,
+      "source": "Ticketmaster"
+    },
+    {
+      "title": "Old Beach Farmers Market",
+      "date": "2027-01-16",
+      "time": "09:00",
+      "kind": "Market",
+      "place": "19th St, Old Beach",
+      "city": "Virginia Beach",
+      "url": "https://marketspread.com/market/9028/old-beach-farmers-market",
+      "free": true,
+      "note": "Free",
+      "source": "Farmers markets"
+    },
+    {
+      "title": "Shore Drive Farm Market",
+      "date": "2027-01-16",
+      "time": "09:00",
+      "kind": "Market",
+      "place": "Shore Drive",
+      "city": "Virginia Beach",
+      "url": "https://marketspread.com/market/12678/shore-drive-farm-market/",
+      "free": true,
+      "note": "Free · check the date before you go",
+      "source": "Farmers markets"
+    },
+    {
+      "title": "Strauss & Mozart for the New Year",
+      "kind": "Music",
+      "place": "Sandler Center for the Performing Arts",
+      "city": "Virginia Beach",
+      "url": "https://virginiasymphony.org/event/strauss-mozart-for-the-new-year/",
+      "free": false,
+      "date": "2027-01-16",
+      "time": "14:30",
+      "note": null,
+      "source": "Virginia Symphony"
+    },
+    {
+      "title": "Pre-show performance inside The Gallery at the Attucks prior to all Virginia Arts Festival Attucks Jazz Club events",
+      "kind": "Art",
+      "place": "The Gallery at the Attucks Theatre",
+      "city": "Norfolk",
+      "url": "https://norfolkarts.net/event/free-pre-show-performance-inside-the-gallery-at-the-attucks-prior-to-all-virginia-arts-festival-attucks-jazz-club-events/2027-01-16/",
+      "free": true,
+      "date": "2027-01-16",
+      "time": "18:30",
+      "note": "Free",
+      "source": "Norfolk Arts"
+    },
+    {
+      "title": "A Tribute to Dr. Martin Luther King, Jr.",
+      "kind": "Music",
+      "place": "Sandler Center for the Performing Arts",
+      "city": "Virginia Beach",
+      "url": "https://virginiasymphony.org/event/mlk-vb/",
+      "free": false,
+      "date": "2027-01-16",
+      "time": "19:30",
+      "note": null,
+      "source": "Virginia Symphony"
+    },
+    {
+      "title": "Sherman Irby",
+      "date": "2027-01-16",
+      "time": "19:30",
+      "kind": "Music",
+      "place": "Attucks Theatre",
+      "city": "Norfolk",
+      "url": "https://www.ticketmaster.com/sherman-irby-norfolk-virginia-01-16-2027/event/010065079621B3BB",
+      "note": null,
+      "source": "Ticketmaster"
+    },
+    {
+      "title": "Trial By Fire: a Tribute To Journey",
+      "date": "2027-01-16",
+      "time": "20:00",
+      "kind": "Music",
+      "place": "Elevation 27",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/trial-by-fire-a-tribute-to-virginia-beach-virginia-01-16-2027/event/01006548AB7DDC42",
       "note": null,
       "source": "Ticketmaster"
     }
