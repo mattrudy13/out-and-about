@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-20T00:54:25.773Z",
-  "from": "2026-12-19",
-  "to": "2027-01-15",
+  "updated": "2026-12-20T15:00:04.994Z",
+  "from": "2026-12-20",
+  "to": "2027-01-16",
   "sources": {
     "The Z": {
       "ok": true,
       "events": 1,
-      "checked": "2026-12-13T15:00:03.173Z",
+      "checked": "2026-12-20T15:00:03.410Z",
       "macOnly": true
     },
     "Virginia MOCA": {
@@ -27,7 +27,7 @@
     "Little Theatre of VB": {
       "ok": true,
       "events": 0,
-      "checked": "2026-12-13T15:00:03.173Z",
+      "checked": "2026-12-20T15:00:03.410Z",
       "macOnly": true
     },
     "Ticketmaster": {
@@ -47,76 +47,6 @@
     }
   },
   "events": [
-    {
-      "title": "Old Beach Farmers Market",
-      "date": "2026-12-19",
-      "time": "09:00",
-      "kind": "Market",
-      "place": "19th St, Old Beach",
-      "city": "Virginia Beach",
-      "url": "https://marketspread.com/market/9028/old-beach-farmers-market",
-      "free": true,
-      "note": "Free · check the date before you go",
-      "source": "Farmers markets"
-    },
-    {
-      "title": "Shore Drive Farm Market",
-      "date": "2026-12-19",
-      "time": "09:00",
-      "kind": "Market",
-      "place": "Shore Drive",
-      "city": "Virginia Beach",
-      "url": "https://marketspread.com/market/12678/shore-drive-farm-market/",
-      "free": true,
-      "note": "Free · check the date before you go",
-      "source": "Farmers markets"
-    },
-    {
-      "title": "Holiday Market + Monthly Saturday Studio: Kwanzaa “Roots & Rising”",
-      "kind": "Market",
-      "place": "The Gallery at the Attucks Theatre",
-      "city": "Norfolk",
-      "url": "https://norfolkarts.net/event/holiday-market/",
-      "free": false,
-      "date": "2026-12-19",
-      "time": "12:00",
-      "note": null,
-      "source": "Norfolk Arts"
-    },
-    {
-      "title": "PBJ: JINGLE BELL JAM",
-      "date": "2026-12-19",
-      "time": "15:00",
-      "kind": "Music",
-      "place": "Sandler Center For The Performing Arts",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/pbj-jingle-bell-jam-virginia-beach-virginia-12-19-2026/event/010064F5D23331BC",
-      "note": null,
-      "source": "Ticketmaster"
-    },
-    {
-      "title": "Holiday POPS!",
-      "kind": "Music",
-      "place": "Sandler Center for the Performing Arts",
-      "city": "Virginia Beach",
-      "url": "https://virginiasymphony.org/event/holiday-pops-4/",
-      "free": false,
-      "date": "2026-12-19",
-      "time": "19:30",
-      "note": null,
-      "source": "Virginia Symphony"
-    },
-    {
-      "title": "Deputy Dan: A Tribute To Steely Dan",
-      "date": "2026-12-19",
-      "time": "20:00",
-      "kind": "Music",
-      "place": "Elevation 27",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/deputy-dan-a-tribute-to-steely-virginia-beach-virginia-12-19-2026/event/01006523FF00C164",
-      "note": null,
-      "source": "Ticketmaster"
-    },
     {
       "title": "Virginia Beach Chorale - Unwrapped: The Surprises of Christmas",
       "date": "2026-12-20",
@@ -299,6 +229,18 @@
       "source": "Ticketmaster"
     },
     {
+      "title": "Live at The Z Presents: Jennex",
+      "kind": "Music",
+      "place": "The Z (Zeiders American Dream Theater)",
+      "city": "Virginia Beach",
+      "url": "https://thez.org/event/jennex/",
+      "free": false,
+      "date": "2027-01-15",
+      "time": "19:30",
+      "note": null,
+      "source": "The Z"
+    },
+    {
       "title": "Wannabe: The Spice Girls Tribute",
       "date": "2027-01-15",
       "time": "20:00",
@@ -311,17 +253,6 @@
     }
   ],
   "running": [
-    {
-      "title": "Holidivas",
-      "kind": "Music",
-      "place": "The Z (Zeiders American Dream Theater)",
-      "city": "Virginia Beach",
-      "url": "https://thez.org/event/holidivas-2/",
-      "free": false,
-      "from": "2026-12-18",
-      "to": "2026-12-20",
-      "source": "The Z"
-    },
     {
       "title": "Waitress",
       "kind": "Theater",
