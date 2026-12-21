@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-21T01:13:58.109Z",
-  "from": "2026-12-20",
-  "to": "2027-01-16",
+  "updated": "2026-12-21T19:48:05.303Z",
+  "from": "2026-12-21",
+  "to": "2027-01-17",
   "sources": {
     "The Z": {
       "ok": true,
@@ -10,20 +10,19 @@
       "macOnly": true
     },
     "Virginia MOCA": {
-      "ok": false,
-      "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-      "keptFromLastRun": 1,
-      "checked": "2026-12-20T21:32:25.636Z"
+      "ok": true,
+      "events": 2,
+      "checked": "2026-12-21T19:48:01.070Z"
     },
     "Virginia Symphony": {
-      "ok": false,
-      "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-      "keptFromLastRun": 2,
-      "checked": "2026-12-20T21:32:25.636Z"
+      "ok": true,
+      "events": 2,
+      "checked": "2026-12-21T19:48:01.070Z"
     },
     "Norfolk Arts": {
-      "ok": true,
-      "events": 1,
+      "ok": false,
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+      "keptFromLastRun": 1,
       "checked": "2026-12-21T01:13:54.480Z"
     },
     "Little Theatre of VB": {
@@ -34,32 +33,21 @@
     },
     "Ticketmaster": {
       "ok": true,
-      "events": 22,
-      "checked": "2026-12-21T01:13:54.480Z"
+      "events": 21,
+      "checked": "2026-12-21T19:48:01.070Z"
     },
     "Farmers markets": {
       "ok": true,
       "events": 6,
-      "checked": "2026-12-21T01:13:54.480Z"
+      "checked": "2026-12-21T19:48:01.070Z"
     },
     "Running (hand-kept)": {
       "ok": true,
       "events": 0,
-      "checked": "2026-12-21T01:13:54.480Z"
+      "checked": "2026-12-21T19:48:01.070Z"
     }
   },
   "events": [
-    {
-      "title": "Virginia Beach Chorale - Unwrapped: The Surprises of Christmas",
-      "date": "2026-12-20",
-      "time": "19:00",
-      "kind": "Music",
-      "place": "Sandler Center For The Performing Arts",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/virginia-beach-chorale-unwrapped-the-surprises-virginia-beach-virginia-12-20-2026/event/0100652ADAEB2041",
-      "note": null,
-      "source": "Ticketmaster"
-    },
     {
       "title": "World Ballet Company: The Nutcracker with a Live Orchestra",
       "date": "2026-12-21",
@@ -231,6 +219,18 @@
       "source": "Ticketmaster"
     },
     {
+      "title": "Artist in Residence: Tracey Wilder",
+      "kind": "Art",
+      "place": "Virginia MOCA",
+      "city": "Virginia Beach",
+      "url": "https://virginiamoca.org/event/artist-in-residence-tracey-wilder/",
+      "free": false,
+      "date": "2027-01-13",
+      "time": null,
+      "note": "Runs through Jan 17",
+      "source": "Virginia MOCA"
+    },
+    {
       "title": "Live at The Z Presents: Jennex",
       "kind": "Music",
       "place": "The Z (Zeiders American Dream Theater)",
@@ -347,6 +347,17 @@
       "from": "2027-01-05",
       "to": "2027-01-10",
       "source": "Ticketmaster"
+    },
+    {
+      "title": "Artist in Residence: Tracey Wilder",
+      "kind": "Art",
+      "place": "Virginia MOCA",
+      "city": "Virginia Beach",
+      "url": "https://virginiamoca.org/event/artist-in-residence-tracey-wilder/",
+      "free": false,
+      "from": "2027-01-13",
+      "to": "2027-01-17",
+      "source": "Virginia MOCA"
     },
     {
       "title": "Made in VA Biennial 2026",
