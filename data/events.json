@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T19:48:05.303Z",
+  "updated": "2026-12-22T03:19:07.543Z",
   "from": "2026-12-21",
   "to": "2027-01-17",
   "sources": {
@@ -12,18 +12,17 @@
     "Virginia MOCA": {
       "ok": true,
       "events": 2,
-      "checked": "2026-12-21T19:48:01.070Z"
+      "checked": "2026-12-22T03:19:02.819Z"
     },
     "Virginia Symphony": {
       "ok": true,
       "events": 2,
-      "checked": "2026-12-21T19:48:01.070Z"
+      "checked": "2026-12-22T03:19:02.819Z"
     },
     "Norfolk Arts": {
-      "ok": false,
-      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-      "keptFromLastRun": 1,
-      "checked": "2026-12-21T01:13:54.480Z"
+      "ok": true,
+      "events": 1,
+      "checked": "2026-12-22T03:19:02.819Z"
     },
     "Little Theatre of VB": {
       "ok": true,
@@ -33,18 +32,18 @@
     },
     "Ticketmaster": {
       "ok": true,
-      "events": 21,
-      "checked": "2026-12-21T19:48:01.070Z"
+      "events": 20,
+      "checked": "2026-12-22T03:19:02.819Z"
     },
     "Farmers markets": {
       "ok": true,
       "events": 6,
-      "checked": "2026-12-21T19:48:01.070Z"
+      "checked": "2026-12-22T03:19:02.819Z"
     },
     "Running (hand-kept)": {
       "ok": true,
       "events": 0,
-      "checked": "2026-12-21T19:48:01.070Z"
+      "checked": "2026-12-22T03:19:02.819Z"
     }
   },
   "events": [
@@ -90,17 +89,6 @@
       "place": "Elevation 27",
       "city": "Virginia Beach",
       "url": "https://www.ticketmaster.com/dave-matthews-tribute-band-virginia-beach-virginia-12-30-2026/event/01006532AEFB36E2",
-      "note": null,
-      "source": "Ticketmaster"
-    },
-    {
-      "title": "RnB Block Party",
-      "date": "2026-12-31",
-      "time": "20:00",
-      "kind": "Music",
-      "place": "Scope Arena",
-      "city": "Norfolk",
-      "url": "https://www.ticketmaster.com/rnb-block-party-norfolk-virginia-12-31-2026/event/01006578A6457F34",
       "note": null,
       "source": "Ticketmaster"
     },
