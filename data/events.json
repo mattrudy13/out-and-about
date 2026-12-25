@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-24T22:49:20.767Z",
-  "from": "2026-12-24",
-  "to": "2027-01-20",
+  "updated": "2026-12-25T17:13:49.417Z",
+  "from": "2026-12-25",
+  "to": "2027-01-21",
   "sources": {
     "The Z": {
       "ok": true,
@@ -10,22 +10,19 @@
       "macOnly": true
     },
     "Virginia MOCA": {
-      "ok": false,
-      "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-      "keptFromLastRun": 2,
-      "checked": "2026-12-24T17:14:38.432Z"
+      "ok": true,
+      "events": 3,
+      "checked": "2026-12-25T17:13:45.311Z"
     },
     "Virginia Symphony": {
-      "ok": false,
-      "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-      "keptFromLastRun": 2,
-      "checked": "2026-12-24T17:14:38.432Z"
+      "ok": true,
+      "events": 2,
+      "checked": "2026-12-25T17:13:45.311Z"
     },
     "Norfolk Arts": {
-      "ok": false,
-      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-      "keptFromLastRun": 1,
-      "checked": "2026-12-24T17:14:38.432Z"
+      "ok": true,
+      "events": 2,
+      "checked": "2026-12-25T17:13:45.311Z"
     },
     "Little Theatre of VB": {
       "ok": true,
@@ -35,18 +32,18 @@
     },
     "Ticketmaster": {
       "ok": true,
-      "events": 18,
-      "checked": "2026-12-24T22:49:19.401Z"
+      "events": 19,
+      "checked": "2026-12-25T17:13:45.311Z"
     },
     "Farmers markets": {
       "ok": true,
       "events": 6,
-      "checked": "2026-12-24T22:49:19.401Z"
+      "checked": "2026-12-25T17:13:45.311Z"
     },
     "Running (hand-kept)": {
       "ok": true,
       "events": 0,
-      "checked": "2026-12-24T22:49:19.401Z"
+      "checked": "2026-12-25T17:13:45.311Z"
     }
   },
   "events": [
@@ -301,6 +298,41 @@
       "place": "Elevation 27",
       "city": "Virginia Beach",
       "url": "https://www.ticketmaster.com/trial-by-fire-a-tribute-to-virginia-beach-virginia-01-16-2027/event/01006548AB7DDC42",
+      "note": null,
+      "source": "Ticketmaster"
+    },
+    {
+      "title": "Art Crit Night",
+      "kind": "Art",
+      "place": "Virginia MOCA",
+      "city": "Virginia Beach",
+      "url": "https://virginiamoca.org/event/art-crit-night/",
+      "free": false,
+      "date": "2027-01-21",
+      "time": "17:30",
+      "note": null,
+      "source": "Virginia MOCA"
+    },
+    {
+      "title": "Thursday Art Brew with the artists each month inside The Gallery at the Attucks",
+      "kind": "Art",
+      "place": "The Gallery at the Attucks Theatre",
+      "city": "Norfolk",
+      "url": "https://norfolkarts.net/event/thursday-art-brew/2027-01-21/",
+      "free": false,
+      "date": "2027-01-21",
+      "time": "17:30",
+      "note": null,
+      "source": "Norfolk Arts"
+    },
+    {
+      "title": "Tribute to Leon Russell and Mad Dogs & Englishmen ft Teddy Jack",
+      "date": "2027-01-21",
+      "time": "19:30",
+      "kind": "Music",
+      "place": "Elevation 27",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/tribute-to-leon-russell-and-mad-virginia-beach-virginia-01-21-2027/event/01006555DE714793",
       "note": null,
       "source": "Ticketmaster"
     }
