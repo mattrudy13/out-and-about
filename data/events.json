@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T15:00:05.030Z",
+  "updated": "2026-12-27T16:57:14.932Z",
   "from": "2026-12-27",
   "to": "2027-01-23",
   "sources": {
@@ -12,17 +12,17 @@
     "Virginia MOCA": {
       "ok": true,
       "events": 3,
-      "checked": "2026-12-27T01:28:36.081Z"
+      "checked": "2026-12-27T16:57:09.843Z"
     },
     "Virginia Symphony": {
       "ok": true,
       "events": 2,
-      "checked": "2026-12-27T01:28:36.081Z"
+      "checked": "2026-12-27T16:57:09.843Z"
     },
     "Norfolk Arts": {
       "ok": true,
       "events": 2,
-      "checked": "2026-12-27T01:28:36.081Z"
+      "checked": "2026-12-27T16:57:09.843Z"
     },
     "Little Theatre of VB": {
       "ok": true,
@@ -32,18 +32,18 @@
     },
     "Ticketmaster": {
       "ok": true,
-      "events": 20,
-      "checked": "2026-12-27T01:28:36.081Z"
+      "events": 21,
+      "checked": "2026-12-27T16:57:09.843Z"
     },
     "Farmers markets": {
       "ok": true,
       "events": 6,
-      "checked": "2026-12-27T01:28:36.081Z"
+      "checked": "2026-12-27T16:57:09.843Z"
     },
     "Running (hand-kept)": {
       "ok": true,
       "events": 0,
-      "checked": "2026-12-27T01:28:36.081Z"
+      "checked": "2026-12-27T16:57:09.843Z"
     }
   },
   "events": [
@@ -346,6 +346,29 @@
       "time": null,
       "note": "Runs through Feb 14",
       "source": "Little Theatre of VB"
+    },
+    {
+      "title": "Shore Drive Farm Market",
+      "date": "2027-01-23",
+      "time": "09:00",
+      "kind": "Market",
+      "place": "Shore Drive",
+      "city": "Virginia Beach",
+      "url": "https://marketspread.com/market/12678/shore-drive-farm-market/",
+      "free": true,
+      "note": "Free · check the date before you go",
+      "source": "Farmers markets"
+    },
+    {
+      "title": "The Deloreans Ultimate 80s Tribute Band",
+      "date": "2027-01-23",
+      "time": "20:00",
+      "kind": "Music",
+      "place": "Elevation 27",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/the-deloreans-ultimate-80s-tribute-band-virginia-beach-virginia-01-23-2027/event/01006556AD65E082",
+      "note": null,
+      "source": "Ticketmaster"
     }
   ],
   "running": [
