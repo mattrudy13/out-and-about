@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-28T02:09:34.088Z",
-  "from": "2026-12-27",
-  "to": "2027-01-23",
+  "updated": "2026-12-28T20:48:01.299Z",
+  "from": "2026-12-28",
+  "to": "2027-01-24",
   "sources": {
     "The Z": {
       "ok": true,
@@ -10,22 +10,19 @@
       "macOnly": true
     },
     "Virginia MOCA": {
-      "ok": false,
-      "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-      "keptFromLastRun": 3,
-      "checked": "2026-12-27T22:12:22.702Z"
+      "ok": true,
+      "events": 4,
+      "checked": "2026-12-28T20:47:55.309Z"
     },
     "Virginia Symphony": {
-      "ok": false,
-      "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-      "keptFromLastRun": 2,
-      "checked": "2026-12-27T22:12:22.702Z"
+      "ok": true,
+      "events": 2,
+      "checked": "2026-12-28T20:47:55.309Z"
     },
     "Norfolk Arts": {
-      "ok": false,
-      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-      "keptFromLastRun": 2,
-      "checked": "2026-12-27T22:12:22.702Z"
+      "ok": true,
+      "events": 2,
+      "checked": "2026-12-28T20:47:55.309Z"
     },
     "Little Theatre of VB": {
       "ok": true,
@@ -36,17 +33,17 @@
     "Ticketmaster": {
       "ok": true,
       "events": 21,
-      "checked": "2026-12-28T02:09:32.352Z"
+      "checked": "2026-12-28T20:47:55.309Z"
     },
     "Farmers markets": {
       "ok": true,
       "events": 6,
-      "checked": "2026-12-28T02:09:32.352Z"
+      "checked": "2026-12-28T20:47:55.309Z"
     },
     "Running (hand-kept)": {
       "ok": true,
       "events": 0,
-      "checked": "2026-12-28T02:09:32.352Z"
+      "checked": "2026-12-28T20:47:55.309Z"
     }
   },
   "events": [
@@ -372,6 +369,18 @@
       "url": "https://www.ticketmaster.com/the-deloreans-ultimate-80s-tribute-band-virginia-beach-virginia-01-23-2027/event/01006556AD65E082",
       "note": null,
       "source": "Ticketmaster"
+    },
+    {
+      "title": "Art in the Atrium",
+      "kind": "Art",
+      "place": "Virginia MOCA",
+      "city": "Virginia Beach",
+      "url": "https://virginiamoca.org/event/art-in-the-atrium/",
+      "free": false,
+      "date": "2027-01-24",
+      "time": "11:00",
+      "note": null,
+      "source": "Virginia MOCA"
     }
   ],
   "running": [
