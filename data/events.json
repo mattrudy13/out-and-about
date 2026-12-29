@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T20:48:01.299Z",
+  "updated": "2026-12-29T04:12:52.714Z",
   "from": "2026-12-28",
   "to": "2027-01-24",
   "sources": {
@@ -12,17 +12,17 @@
     "Virginia MOCA": {
       "ok": true,
       "events": 4,
-      "checked": "2026-12-28T20:47:55.309Z"
+      "checked": "2026-12-29T04:12:46.821Z"
     },
     "Virginia Symphony": {
       "ok": true,
       "events": 2,
-      "checked": "2026-12-28T20:47:55.309Z"
+      "checked": "2026-12-29T04:12:46.821Z"
     },
     "Norfolk Arts": {
       "ok": true,
       "events": 2,
-      "checked": "2026-12-28T20:47:55.309Z"
+      "checked": "2026-12-29T04:12:46.821Z"
     },
     "Little Theatre of VB": {
       "ok": true,
@@ -33,17 +33,17 @@
     "Ticketmaster": {
       "ok": true,
       "events": 21,
-      "checked": "2026-12-28T20:47:55.309Z"
+      "checked": "2026-12-29T04:12:46.821Z"
     },
     "Farmers markets": {
       "ok": true,
       "events": 6,
-      "checked": "2026-12-28T20:47:55.309Z"
+      "checked": "2026-12-29T04:12:46.821Z"
     },
     "Running (hand-kept)": {
       "ok": true,
       "events": 0,
-      "checked": "2026-12-28T20:47:55.309Z"
+      "checked": "2026-12-29T04:12:46.821Z"
     }
   },
   "events": [
