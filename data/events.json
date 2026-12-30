@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T17:40:01.339Z",
+  "updated": "2026-12-30T23:35:33.003Z",
   "from": "2026-12-30",
   "to": "2027-01-26",
   "sources": {
@@ -10,22 +10,19 @@
       "macOnly": true
     },
     "Virginia MOCA": {
-      "ok": false,
-      "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-      "keptFromLastRun": 4,
-      "checked": "2026-12-29T23:31:48.727Z"
+      "ok": true,
+      "events": 4,
+      "checked": "2026-12-30T23:35:28.554Z"
     },
     "Virginia Symphony": {
-      "ok": false,
-      "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
-      "keptFromLastRun": 2,
-      "checked": "2026-12-29T23:31:48.727Z"
+      "ok": true,
+      "events": 2,
+      "checked": "2026-12-30T23:35:28.554Z"
     },
     "Norfolk Arts": {
-      "ok": false,
-      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-      "keptFromLastRun": 2,
-      "checked": "2026-12-29T23:31:48.727Z"
+      "ok": true,
+      "events": 2,
+      "checked": "2026-12-30T23:35:28.554Z"
     },
     "Little Theatre of VB": {
       "ok": true,
@@ -36,17 +33,17 @@
     "Ticketmaster": {
       "ok": true,
       "events": 21,
-      "checked": "2026-12-30T17:39:59.797Z"
+      "checked": "2026-12-30T23:35:28.554Z"
     },
     "Farmers markets": {
       "ok": true,
       "events": 6,
-      "checked": "2026-12-30T17:39:59.797Z"
+      "checked": "2026-12-30T23:35:28.554Z"
     },
     "Running (hand-kept)": {
       "ok": true,
       "events": 0,
-      "checked": "2026-12-30T17:39:59.797Z"
+      "checked": "2026-12-30T23:35:28.554Z"
     }
   },
   "events": [
@@ -251,7 +248,7 @@
       "kind": "Art",
       "place": "The Gallery at the Attucks Theatre",
       "city": "Norfolk",
-      "url": "https://norfolkarts.net/event/free-pre-show-performance-inside-the-gallery-at-the-attucks-prior-to-all-virginia-arts-festival-attucks-jazz-club-events/2027-01-16/",
+      "url": "https://norfolkarts.net/event/free-pre-show-performance-inside-the-gallery-at-the-attucks-prior-to-all-virginia-arts-festival-attucks-jazz-club-events-2/",
       "free": true,
       "date": "2027-01-16",
       "time": "18:30",
