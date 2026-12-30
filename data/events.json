@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-29T23:31:53.454Z",
-  "from": "2026-12-29",
-  "to": "2027-01-25",
+  "updated": "2026-12-30T17:40:01.339Z",
+  "from": "2026-12-30",
+  "to": "2027-01-26",
   "sources": {
     "The Z": {
       "ok": true,
@@ -10,18 +10,21 @@
       "macOnly": true
     },
     "Virginia MOCA": {
-      "ok": true,
-      "events": 4,
+      "ok": false,
+      "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "keptFromLastRun": 4,
       "checked": "2026-12-29T23:31:48.727Z"
     },
     "Virginia Symphony": {
-      "ok": true,
-      "events": 2,
+      "ok": false,
+      "error": "Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "keptFromLastRun": 2,
       "checked": "2026-12-29T23:31:48.727Z"
     },
     "Norfolk Arts": {
-      "ok": true,
-      "events": 2,
+      "ok": false,
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+      "keptFromLastRun": 2,
       "checked": "2026-12-29T23:31:48.727Z"
     },
     "Little Theatre of VB": {
@@ -33,17 +36,17 @@
     "Ticketmaster": {
       "ok": true,
       "events": 21,
-      "checked": "2026-12-29T23:31:48.727Z"
+      "checked": "2026-12-30T17:39:59.797Z"
     },
     "Farmers markets": {
       "ok": true,
       "events": 6,
-      "checked": "2026-12-29T23:31:48.727Z"
+      "checked": "2026-12-30T17:39:59.797Z"
     },
     "Running (hand-kept)": {
       "ok": true,
       "events": 0,
-      "checked": "2026-12-29T23:31:48.727Z"
+      "checked": "2026-12-30T17:39:59.797Z"
     }
   },
   "events": [
