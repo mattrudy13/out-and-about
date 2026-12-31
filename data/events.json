@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-30T23:35:33.003Z",
-  "from": "2026-12-30",
-  "to": "2027-01-26",
+  "updated": "2026-12-31T17:52:16.984Z",
+  "from": "2026-12-31",
+  "to": "2027-01-27",
   "sources": {
     "The Z": {
       "ok": true,
@@ -12,17 +12,17 @@
     "Virginia MOCA": {
       "ok": true,
       "events": 4,
-      "checked": "2026-12-30T23:35:28.554Z"
+      "checked": "2026-12-31T17:52:11.065Z"
     },
     "Virginia Symphony": {
       "ok": true,
       "events": 2,
-      "checked": "2026-12-30T23:35:28.554Z"
+      "checked": "2026-12-31T17:52:11.065Z"
     },
     "Norfolk Arts": {
       "ok": true,
       "events": 2,
-      "checked": "2026-12-30T23:35:28.554Z"
+      "checked": "2026-12-31T17:52:11.065Z"
     },
     "Little Theatre of VB": {
       "ok": true,
@@ -33,31 +33,20 @@
     "Ticketmaster": {
       "ok": true,
       "events": 21,
-      "checked": "2026-12-30T23:35:28.554Z"
+      "checked": "2026-12-31T17:52:11.065Z"
     },
     "Farmers markets": {
       "ok": true,
       "events": 6,
-      "checked": "2026-12-30T23:35:28.554Z"
+      "checked": "2026-12-31T17:52:11.065Z"
     },
     "Running (hand-kept)": {
       "ok": true,
       "events": 0,
-      "checked": "2026-12-30T23:35:28.554Z"
+      "checked": "2026-12-31T17:52:11.065Z"
     }
   },
   "events": [
-    {
-      "title": "Dave Matthews Tribute Band",
-      "date": "2026-12-30",
-      "time": "20:00",
-      "kind": "Music",
-      "place": "Elevation 27",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/dave-matthews-tribute-band-virginia-beach-virginia-12-30-2026/event/01006532AEFB36E2",
-      "note": null,
-      "source": "Ticketmaster"
-    },
     {
       "title": "Last Fair Deal: NYE Night 1",
       "date": "2026-12-31",
@@ -381,6 +370,17 @@
       "time": "11:00",
       "note": null,
       "source": "Virginia MOCA"
+    },
+    {
+      "title": "Kyle Davis | As Seen On The Voice w/ Special Guest River Conley",
+      "date": "2027-01-27",
+      "time": "19:30",
+      "kind": "Music",
+      "place": "Elevation 27",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/kyle-davis-as-seen-on-the-virginia-beach-virginia-01-27-2027/event/0100658EA6CC78D2",
+      "note": null,
+      "source": "Ticketmaster"
     }
   ],
   "running": [
